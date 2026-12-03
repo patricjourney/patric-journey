@@ -1216,7 +1216,13 @@
   // Data structure ready for real photos. Each entry's `photos` array stays empty
   // until images are added — captions auto-derive from place + date range.
   const MEMORIES = [
-    { key:'bkk1', place:'Bangkok',  sub:'Divalux',                        range:'02–04 Dec 2026', photos:[] },
+    { key:'bkk1', place:'Bangkok',  sub:'Divalux',                        range:'02–04 Dec 2026', photos:[
+      { src:'assets/memories/bkk1/IMG_2294.jpg', date:'02 Dec' },
+      { src:'assets/memories/bkk1/IMG_2295.jpg', date:'02 Dec' },
+      { src:'assets/memories/bkk1/IMG_2299.jpg', date:'02 Dec' },
+      { src:'assets/memories/bkk1/IMG_2324_poster.jpg', video:'assets/memories/bkk1/IMG_2324.mp4', date:'02–04 Dec' },
+      { src:'assets/memories/bkk1/IMG_2326.jpg', date:'02–04 Dec' }
+    ] },
     { key:'pqc',  place:'Phu Quoc', sub:'Worldhotels Long Beach Resort',  range:'04–12 Dec 2026', photos:[] },
     { key:'sri',  place:'Si Racha', sub:'Novotel Marina Sriracha',        range:'12–17 Dec 2026', photos:[] },
     { key:'hua',  place:'Hua Hin',  sub:'Putahracsa',                    range:'17–23 Dec 2026', photos:[] },
